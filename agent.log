@@ -1,0 +1,193 @@
+2025-10-17 04:14:46,516 - insider-threat-agent - INFO - Starting Insider Threat Monitoring Agent
+2025-10-17 04:14:46,517 - insider-threat-agent - INFO - mTLS session configured - Device: example-device-001
+2025-10-17 04:14:46,518 - insider-threat-agent - INFO - CA Cert: certs/ca.crt
+2025-10-17 04:14:46,519 - insider-threat-agent - INFO - Client Cert: certs/clients/example_device/client.crt
+2025-10-17 04:14:46,519 - insider-threat-agent - INFO - Client Key: certs/clients/example_device/client.key
+2025-10-17 04:14:46,519 - insider-threat-agent - INFO - Starting monitoring cycle...
+2025-10-17 04:14:46,520 - insider-threat-agent - INFO - Testing connection to https://localhost/health
+2025-10-17 04:14:46,593 - insider-threat-agent - ERROR - Connection test failed - Status: 404
+2025-10-17 04:14:46,596 - insider-threat-agent - ERROR - Connection test failed, aborting monitoring cycle
+2025-10-17 04:14:46,596 - insider-threat-agent - ERROR - Agent completed with errors
+2025-10-17 04:15:08,250 - insider-threat-agent - INFO - Starting Insider Threat Monitoring Agent
+2025-10-17 04:15:08,251 - insider-threat-agent - INFO - mTLS session configured - Device: example-device-001
+2025-10-17 04:15:08,251 - insider-threat-agent - INFO - CA Cert: certs/ca.crt
+2025-10-17 04:15:08,251 - insider-threat-agent - INFO - Client Cert: certs/clients/example_device/client.crt
+2025-10-17 04:15:08,252 - insider-threat-agent - INFO - Client Key: certs/clients/example_device/client.key
+2025-10-17 04:15:08,252 - insider-threat-agent - INFO - Starting monitoring cycle...
+2025-10-17 04:15:08,252 - insider-threat-agent - INFO - Testing connection to https://localhost/health
+2025-10-17 04:15:11,357 - insider-threat-agent - ERROR - Connection test failed - Status: 404
+2025-10-17 04:15:11,357 - insider-threat-agent - ERROR - Connection test failed, aborting monitoring cycle
+2025-10-17 04:15:11,358 - insider-threat-agent - ERROR - Agent completed with errors
+2025-10-17 04:15:32,010 - insider-threat-agent - INFO - Starting Insider Threat Monitoring Agent
+2025-10-17 04:15:32,010 - insider-threat-agent - INFO - mTLS session configured - Device: example-device-001
+2025-10-17 04:15:32,010 - insider-threat-agent - INFO - CA Cert: certs/ca.crt
+2025-10-17 04:15:32,010 - insider-threat-agent - INFO - Client Cert: certs/clients/example_device/client.crt
+2025-10-17 04:15:32,010 - insider-threat-agent - INFO - Client Key: certs/clients/example_device/client.key
+2025-10-17 04:15:32,010 - insider-threat-agent - INFO - Starting monitoring cycle...
+2025-10-17 04:15:32,010 - insider-threat-agent - INFO - Testing connection to https://localhost/health
+2025-10-17 04:15:32,037 - insider-threat-agent - INFO - Connection test successful - Status: 200
+2025-10-17 04:15:32,038 - insider-threat-agent - INFO - Server response: {'api': 'ok', 'mongo': 'ok'}
+2025-10-17 04:15:32,125 - insider-threat-agent - INFO - Sending compliance data to https://localhost/api/compliance
+2025-10-17 04:15:32,243 - insider-threat-agent - INFO - Compliance data sent successfully - Status: 201
+2025-10-17 04:15:32,244 - insider-threat-agent - INFO - Sending log to https://localhost/api/logs
+2025-10-17 04:15:32,285 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 04:15:33,287 - insider-threat-agent - INFO - Sending log to https://localhost/api/logs
+2025-10-17 04:15:33,343 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 04:15:34,347 - insider-threat-agent - INFO - Sending log to https://localhost/api/logs
+2025-10-17 04:15:34,401 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 04:15:35,409 - insider-threat-agent - INFO - Sending log to https://localhost/api/logs
+2025-10-17 04:15:35,465 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 04:15:36,479 - insider-threat-agent - INFO - Monitoring cycle completed - 4/4 events sent successfully
+2025-10-17 04:15:36,481 - insider-threat-agent - INFO - Agent completed successfully
+2025-10-17 04:17:50,156 - insider-threat-agent - INFO - Starting Insider Threat Monitoring Agent
+2025-10-17 04:17:50,157 - insider-threat-agent - INFO - mTLS session configured - Device: example-device-001
+2025-10-17 04:17:50,157 - insider-threat-agent - INFO - CA Cert: certs/ca.crt
+2025-10-17 04:17:50,158 - insider-threat-agent - INFO - Client Cert: certs/clients/example_device/client.crt
+2025-10-17 04:17:50,158 - insider-threat-agent - INFO - Client Key: certs/clients/example_device/client.key
+2025-10-17 04:17:50,158 - insider-threat-agent - INFO - Starting monitoring cycle...
+2025-10-17 04:17:50,158 - insider-threat-agent - INFO - Testing connection to https://localhost/health
+2025-10-17 04:17:50,206 - insider-threat-agent - INFO - Connection test successful - Status: 200
+2025-10-17 04:17:50,206 - insider-threat-agent - INFO - Server response: {'api': 'ok', 'mongo': 'ok'}
+2025-10-17 04:17:50,306 - insider-threat-agent - INFO - Sending compliance data to https://localhost/api/compliance
+2025-10-17 04:17:50,361 - insider-threat-agent - INFO - Compliance data sent successfully - Status: 201
+2025-10-17 04:17:50,361 - insider-threat-agent - INFO - Sending log to https://localhost/api/logs
+2025-10-17 04:17:50,417 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 04:17:51,433 - insider-threat-agent - INFO - Sending log to https://localhost/api/logs
+2025-10-17 04:17:51,484 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 04:17:52,490 - insider-threat-agent - INFO - Sending log to https://localhost/api/logs
+2025-10-17 04:17:52,545 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 04:17:53,547 - insider-threat-agent - INFO - Sending log to https://localhost/api/logs
+2025-10-17 04:17:53,597 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 04:17:54,606 - insider-threat-agent - INFO - Monitoring cycle completed - 4/4 events sent successfully
+2025-10-17 04:17:54,607 - insider-threat-agent - INFO - Agent completed successfully
+2025-10-17 05:18:30,381 - insider-threat-agent - INFO - mTLS configured for workstation-001
+2025-10-17 05:18:30,382 - insider-threat-agent - INFO - Starting monitoring cycle...
+2025-10-17 05:18:30,719 - insider-threat-agent - INFO - Connection test successful
+2025-10-17 05:18:30,995 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:31,010 - insider-threat-agent - INFO - Collected 16 events from System log
+2025-10-17 05:18:31,055 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:31,317 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:31,578 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:31,837 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:32,100 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:32,361 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:32,625 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:32,889 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:33,163 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:33,436 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:33,721 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:33,987 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:34,245 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:34,507 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:34,771 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:35,028 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:35,246 - insider-threat-agent - INFO - Collected 14 events from Application log
+2025-10-17 05:18:35,298 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:35,564 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:35,826 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:36,098 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:36,370 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:36,648 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:36,914 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:37,177 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:37,441 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:37,694 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:37,958 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:38,225 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:38,486 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:38,752 - insider-threat-agent - INFO - Log sent successfully
+2025-10-17 05:18:38,965 - insider-threat-agent - ERROR - Failed to read Security log: (1314, 'OpenEventLogW', 'A required privilege is not held by the client.')
+2025-10-17 05:18:38,966 - insider-threat-agent - INFO - Monitoring cycle complete.
+2025-10-17 05:32:09,265 - insider-threat-agent - INFO - Starting Insider Threat Monitoring Agent
+2025-10-17 05:32:09,266 - insider-threat-agent - INFO - mTLS session configured - Device: kaliVM
+2025-10-17 05:32:09,267 - insider-threat-agent - INFO - CA Cert: certs/ca.crt
+2025-10-17 05:32:09,267 - insider-threat-agent - INFO - Client Cert: certs/clients/kaliVM/client.crt
+2025-10-17 05:32:09,267 - insider-threat-agent - INFO - Client Key: certs/clients/kaliVM/client.key
+2025-10-17 05:32:09,267 - insider-threat-agent - INFO - Starting monitoring cycle...
+2025-10-17 05:32:09,267 - insider-threat-agent - INFO - Testing connection to https://192.168.1.8/health
+2025-10-17 05:32:09,293 - insider-threat-agent - ERROR - Connection test error: HTTPSConnectionPool(host='192.168.1.8', port=443): Max retries exceeded with url: /health (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP address mismatch, certificate is not valid for '192.168.1.8'. (_ssl.c:1007)")))
+2025-10-17 05:32:09,293 - insider-threat-agent - ERROR - Connection test failed, aborting monitoring cycle
+2025-10-17 05:32:09,294 - insider-threat-agent - ERROR - Agent completed with errors
+2025-10-17 05:32:48,139 - insider-threat-agent - INFO - Starting Insider Threat Monitoring Agent
+2025-10-17 05:32:48,140 - insider-threat-agent - INFO - mTLS session configured - Device: kaliVM
+2025-10-17 05:32:48,140 - insider-threat-agent - INFO - CA Cert: certs/ca.crt
+2025-10-17 05:32:48,140 - insider-threat-agent - INFO - Client Cert: certs/clients/kaliVM/client.crt
+2025-10-17 05:32:48,140 - insider-threat-agent - INFO - Client Key: certs/clients/kaliVM/client.key
+2025-10-17 05:32:48,140 - insider-threat-agent - INFO - Starting monitoring cycle...
+2025-10-17 05:32:48,140 - insider-threat-agent - INFO - Testing connection to https://192.168.1.8/health
+2025-10-17 05:32:48,160 - insider-threat-agent - ERROR - Connection test failed - Status: 403
+2025-10-17 05:32:48,161 - insider-threat-agent - ERROR - Connection test failed, aborting monitoring cycle
+2025-10-17 05:32:48,161 - insider-threat-agent - ERROR - Agent completed with errors
+2025-10-17 05:33:05,673 - insider-threat-agent - INFO - Starting Insider Threat Monitoring Agent
+2025-10-17 05:33:05,673 - insider-threat-agent - INFO - mTLS session configured - Device: kaliVM
+2025-10-17 05:33:05,673 - insider-threat-agent - INFO - CA Cert: certs/ca.crt
+2025-10-17 05:33:05,673 - insider-threat-agent - INFO - Client Cert: certs/clients/kaliVM/client.crt
+2025-10-17 05:33:05,673 - insider-threat-agent - INFO - Client Key: certs/clients/kaliVM/client.key
+2025-10-17 05:33:05,673 - insider-threat-agent - INFO - Starting monitoring cycle...
+2025-10-17 05:33:05,673 - insider-threat-agent - INFO - Testing connection to https://192.168.1.8/health
+2025-10-17 05:33:05,706 - insider-threat-agent - INFO - Connection test successful - Status: 200
+2025-10-17 05:33:05,707 - insider-threat-agent - INFO - Server response: {'api': 'ok', 'mongo': 'ok'}
+2025-10-17 05:33:05,859 - insider-threat-agent - INFO - Sending compliance data to https://192.168.1.8/api/compliance
+2025-10-17 05:33:05,914 - insider-threat-agent - INFO - Compliance data sent successfully - Status: 201
+2025-10-17 05:33:05,915 - insider-threat-agent - INFO - Sending log to https://192.168.1.8/api/logs
+2025-10-17 05:33:05,934 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 05:33:06,948 - insider-threat-agent - INFO - Sending log to https://192.168.1.8/api/logs
+2025-10-17 05:33:06,959 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 05:33:07,973 - insider-threat-agent - INFO - Sending log to https://192.168.1.8/api/logs
+2025-10-17 05:33:07,985 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 05:33:08,999 - insider-threat-agent - INFO - Sending log to https://192.168.1.8/api/logs
+2025-10-17 05:33:09,013 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 05:33:10,024 - insider-threat-agent - INFO - Monitoring cycle completed - 4/4 events sent successfully
+2025-10-17 05:33:10,024 - insider-threat-agent - INFO - Agent completed successfully
+2025-10-17 05:39:32,406 - insider-threat-agent - INFO - Starting Insider Threat Monitoring Agent
+2025-10-17 05:39:32,406 - insider-threat-agent - INFO - mTLS session configured - Device: kaliVM
+2025-10-17 05:39:32,406 - insider-threat-agent - INFO - CA Cert: certs/ca.crt
+2025-10-17 05:39:32,407 - insider-threat-agent - INFO - Client Cert: certs/clients/kaliVM/client.crt
+2025-10-17 05:39:32,407 - insider-threat-agent - INFO - Client Key: certs/clients/kaliVM/client.key
+2025-10-17 05:39:32,407 - insider-threat-agent - INFO - Starting monitoring cycle...
+2025-10-17 05:39:32,407 - insider-threat-agent - INFO - Testing connection to http://192.168.1.8:5000/health
+2025-10-17 05:39:32,421 - insider-threat-agent - INFO - Connection test successful - Status: 200
+2025-10-17 05:39:32,421 - insider-threat-agent - INFO - Server response: {'api': 'ok', 'mongo': 'ok'}
+2025-10-17 05:39:32,489 - insider-threat-agent - INFO - Sending compliance data to http://192.168.1.8:5000/api/compliance
+2025-10-17 05:39:32,499 - insider-threat-agent - INFO - Compliance data sent successfully - Status: 201
+2025-10-17 05:39:32,499 - insider-threat-agent - INFO - Sending log to http://192.168.1.8:5000/api/logs
+2025-10-17 05:39:32,511 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 05:39:33,515 - insider-threat-agent - INFO - Sending log to http://192.168.1.8:5000/api/logs
+2025-10-17 05:39:33,527 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 05:39:34,540 - insider-threat-agent - INFO - Sending log to http://192.168.1.8:5000/api/logs
+2025-10-17 05:39:34,559 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 05:39:35,565 - insider-threat-agent - INFO - Sending log to http://192.168.1.8:5000/api/logs
+2025-10-17 05:39:35,574 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 05:39:36,575 - insider-threat-agent - INFO - Monitoring cycle completed - 4/4 events sent successfully
+2025-10-17 05:39:36,576 - insider-threat-agent - INFO - Agent completed successfully
+2025-10-17 05:51:08,553 - insider-threat-agent - INFO - Starting Insider Threat Monitoring Agent
+2025-10-17 05:51:08,554 - insider-threat-agent - INFO - mTLS session configured - Device: kaliVM
+2025-10-17 05:51:08,554 - insider-threat-agent - INFO - CA Cert: certs/ca.crt
+2025-10-17 05:51:08,554 - insider-threat-agent - INFO - Client Cert: certs/clients/kaliVM/client.crt
+2025-10-17 05:51:08,554 - insider-threat-agent - INFO - Client Key: certs/clients/kaliVM/client.key
+2025-10-17 05:51:08,554 - insider-threat-agent - INFO - Starting monitoring cycle...
+2025-10-17 05:51:08,554 - insider-threat-agent - INFO - Testing connection to https://192.168.1.8/health
+2025-10-17 05:51:08,593 - insider-threat-agent - INFO - Connection test successful - Status: 200
+2025-10-17 05:51:08,593 - insider-threat-agent - INFO - Server response: {'api': 'ok', 'mongo': 'ok'}
+2025-10-17 05:51:08,675 - insider-threat-agent - INFO - Sending compliance data to https://192.168.1.8/api/compliance
+2025-10-17 05:51:08,685 - insider-threat-agent - INFO - Compliance data sent successfully - Status: 201
+2025-10-17 05:51:08,686 - insider-threat-agent - INFO - Sending log to https://192.168.1.8/api/logs
+2025-10-17 05:51:08,697 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 05:51:09,702 - insider-threat-agent - INFO - Sending log to https://192.168.1.8/api/logs
+2025-10-17 05:51:09,717 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 05:51:10,726 - insider-threat-agent - INFO - Sending log to https://192.168.1.8/api/logs
+2025-10-17 05:51:10,736 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 05:51:11,750 - insider-threat-agent - INFO - Sending log to https://192.168.1.8/api/logs
+2025-10-17 05:51:11,770 - insider-threat-agent - INFO - Log sent successfully - Status: 201
+2025-10-17 05:51:12,777 - insider-threat-agent - INFO - Monitoring cycle completed - 4/4 events sent successfully
+2025-10-17 05:51:12,777 - insider-threat-agent - INFO - Agent completed successfully
+2025-10-18 03:34:28,837 - insider-threat-agent - INFO - Starting Insider Threat Monitoring Agent
+2025-10-18 03:34:28,838 - insider-threat-agent - INFO - mTLS session configured - Device: kaliVM
+2025-10-18 03:34:28,838 - insider-threat-agent - INFO - CA Cert: certs/ca.crt
+2025-10-18 03:34:28,838 - insider-threat-agent - INFO - Client Cert: certs/clients/kaliVM/client.crt
+2025-10-18 03:34:28,838 - insider-threat-agent - INFO - Client Key: certs/clients/kaliVM/client.key
+2025-10-18 03:34:28,838 - insider-threat-agent - INFO - Starting monitoring cycle...
+2025-10-18 03:34:28,839 - insider-threat-agent - INFO - Testing connection to https://192.168.1.8/health
+2025-10-18 03:34:38,854 - insider-threat-agent - ERROR - Connection test error: HTTPSConnectionPool(host='192.168.1.8', port=443): Max retries exceeded with url: /health (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x00000220173A8310>, 'Connection to 192.168.1.8 timed out. (connect timeout=10)'))
+2025-10-18 03:34:38,854 - insider-threat-agent - ERROR - Connection test failed, aborting monitoring cycle
+2025-10-18 03:34:38,854 - insider-threat-agent - ERROR - Agent completed with errors
