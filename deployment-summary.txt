@@ -1,0 +1,17 @@
+﻿FREE DEPLOYMENT SUMMARY
+=======================
+
+GitHub Repository: 
+MongoDB URI: 
+Secret Key: 
+
+Next Steps:
+1. Complete the Render.com deployment
+2. Access your app at: https://insider-threat-server.onrender.com
+3. Login with admin/admin123
+4. Change the default password
+5. Configure your domain (optional)
+
+Support:
+- Render docs: https://render.com/docs
+- MongoDB Atlas: https://docs.atlas.mongodb.com
